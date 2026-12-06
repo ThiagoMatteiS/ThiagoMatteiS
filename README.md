@@ -3,8 +3,8 @@
 
 <p align="left">
   Olá, me chamo <strong>Thiago Mattei</strong>. <br>
-  Sou estudante de Engenharia de Software pela Universidade de Caxias do Sul
-  Sou técnico em Desenvolvimento de Sistemas, com foco em <strong>desenvolvimento web e criação de Softwares</strong>.<br>
+    Sou estudante de <strong>Engenharia de Software</strong> pela Universidade de Caxias do Sul <br>
+  Sou <strong>técnico em Desenvolvimento de Sistemas</strong>, com foco em <strong>desenvolvimento web e criação de Softwares</strong>.<br>
   Tenho conhecimentos em <strong>JavaScript</strong>, <strong>HTML</strong>, <strong>CSS</strong> e <strong>Git/GitHub</strong>, <strong>TypeScript</strong>, <strong>React</strong>, <strong>Node</strong>, adquiridos em projetos acadêmicos e estudos autodidatas.<br>
   Busco uma <strong>oportunidade de estágio</strong> ou posição <strong>júnior</strong> para aplicar meus conhecimentos e continuar evoluindo na área de tecnologia.
 </p>
